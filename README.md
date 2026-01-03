@@ -6,6 +6,7 @@
 <p align="center">
 	<b>AI-Powered Learner | JEE Aspirant | Content Creator | Building Tomorrow, Today</b><br>
 	<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=3A0CA3&center=true&vCenter=true&width=650&lines=JEE+2027+Aspirant;AI+%2B+Prompt+Engineering+Enthusiast;Web+%26+App+Innovator;Consistent+5AM+Study+Streaks" alt="Typing SVG">
+    <img src="https://uptime.betterstack.com/status-badges/v1/monitor/2ca4c.svg" alt="Better Stack Badge">
 </p>
 <br>
 
